@@ -92,12 +92,11 @@
 <br/>
 
 <p align="center">
-  <img height="180rem" src="https://github-readme-stats.vercel.app/api?username=xandao-dev&show_icons=true&hide=commits,contribs&bg_color=080b24&title_color=a065fa&text_color=ffffff&icon_color=a065fa&hide_border=true" alt="xandao-dev github stats card">
-  <img height="180rem" src="https://github-readme-stats.vercel.app/api/top-langs/?username=xandao-dev&layout=compact&langs_count=6&bg_color=080b24&title_color=a065fa&text_color=ffffff&hide_border=true" alt="xandao-dev most used languages">
+  <img height="140" src="https://github-readme-stats.vercel.app/api?username=xandao-dev&show_icons=true&hide=commits,contribs&card_width=420&bg_color=14181b&title_color=60cc98&text_color=eceff0&icon_color=60cc98&ring_color=60cc98&border_color=2d343a&border_radius=8" alt="xandao-dev GitHub stats"/>
+  <img height="140" src="https://github-readme-stats.vercel.app/api/top-langs/?username=xandao-dev&layout=compact&langs_count=6&bg_color=14181b&title_color=60cc98&text_color=eceff0&icon_color=60cc98&ring_color=60cc98&border_color=2d343a&border_radius=8" alt="xandao-dev most used languages"/>
 </p>
-
 <p align="center">
-  <img height="180rem" src="https://streak-stats.demolab.com/?user=xandao-dev&background=080b24&ring=a065fa&fire=a065fa&currStreakNum=ffffff&sideNums=ffffff&currStreakLabel=a065fa&sideLabels=ffffff&dates=cccccc&stroke=a065fa&hide_border=true" alt="xandao-dev contribution streak, private work included">
+  <img height="140" src="https://streak-stats.demolab.com/?user=xandao-dev&card_width=810&card_height=170&background=14181b&border=2d343a&stroke=2d343a&ring=60cc98&fire=60cc98&currStreakNum=eceff0&sideNums=eceff0&currStreakLabel=60cc98&sideLabels=bcc4c9&dates=9aa4ab&border_radius=8" alt="xandao-dev contribution streak, private work included"/>
 </p>
 
 <!-- Y HYPE Statistics: https://yhype.me/github/ -->
