@@ -70,7 +70,7 @@
 <br/>
 
 <p align="center">
-  <img height="180rem" src="https://github-readme-stats.vercel.app/api?username=xandao-dev&show_icons=true&include_all_commits=true&count_private=true&bg_color=080b24&title_color=a065fa&text_color=ffffff&icon_color=a065fa&hide_border=true" alt="xandao-dev github stats card">
+  <img height="180rem" src="https://github-readme-stats.vercel.app/api?username=xandao-dev&show_icons=true&count_private=true&bg_color=080b24&title_color=a065fa&text_color=ffffff&icon_color=a065fa&hide_border=true" alt="xandao-dev github stats card">
   <img height="180rem" src="https://github-readme-stats.vercel.app/api/top-langs/?username=xandao-dev&layout=compact&langs_count=6&bg_color=080b24&title_color=a065fa&text_color=ffffff&hide_border=true" alt="xandao-dev most used languages">
 </p>
 
